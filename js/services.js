@@ -1,14 +1,17 @@
 function renderServiceCard(s) {
   return `
-    <article class="overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:shadow-md">
-      <div class="aspect-[4/3] overflow-hidden">
-        <img src="${s.img}" alt="${s.name}" class="h-full w-full object-cover">
+    <article class="group overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+      <div class="relative aspect-[4/3] overflow-hidden">
+        <img src="${s.img}" alt="${s.name}" class="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-110">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-black/0 to-black/0 opacity-0 transition duration-300 group-hover:opacity-100"></div>
+        <span class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-[11px] font-semibold text-ink shadow-sm backdrop-blur">${s.duration}</span>
+        <span class="absolute bottom-3 right-3 translate-y-2 rounded-full bg-white px-3 py-1.5 text-[11px] font-semibold text-ink opacity-0 shadow-sm transition duration-300 group-hover:translate-y-0 group-hover:opacity-100">${money(s.price)}</span>
       </div>
       <div class="p-6">
         <h3 class="font-serif font-bold">${s.name}</h3>
         <p class="mt-1.5 text-sm text-gray-500">${s.desc} Durée de la prestation : ${s.duration}.</p>
         <span class="mt-3 block text-sm font-semibold">À partir de ${money(s.price)}</span>
-        <a href="rendez-vous.html?service=${s.id}" class="mt-4 block rounded-full bg-ink py-3 text-center text-sm font-semibold text-white hover:bg-black">Réserver</a>
+        <a href="rendez-vous.html?service=${s.id}" class="mt-4 block rounded-full bg-ink py-3 text-center text-sm font-semibold text-white transition hover:bg-black">Réserver</a>
       </div>
     </article>`;
 }

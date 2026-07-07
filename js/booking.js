@@ -9,14 +9,14 @@ function renderCategories() {
     const sample = SERVICES.find(s => s.cat === c.id);
     const count = SERVICES.filter(s => s.cat === c.id).length;
     return `
-      <button class="category-card overflow-hidden rounded-2xl border border-gray-100 bg-white text-left shadow-sm transition hover:shadow-md" data-cat="${c.id}">
-        <div class="aspect-[4/3] overflow-hidden"><img src="${sample.img}" alt="${c.label}" class="h-full w-full object-cover"></div>
+      <button class="category-card group overflow-hidden rounded-2xl border border-gray-100 bg-white text-left shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl" data-cat="${c.id}">
+        <div class="aspect-[4/3] overflow-hidden"><img src="${sample.img}" alt="${c.label}" class="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-110"></div>
         <div class="flex items-center justify-between p-4">
           <div>
             <h3 class="font-serif font-bold">${c.label}</h3>
             <span class="text-sm text-gray-500">${count} prestation${count > 1 ? 's' : ''}</span>
           </div>
-          <span class="text-gray-400">→</span>
+          <span class="text-gray-400 transition group-hover:translate-x-1 group-hover:text-ink">→</span>
         </div>
       </button>`;
   }).join('');
@@ -33,8 +33,8 @@ function renderServiceChoices() {
   const wrap = document.getElementById('serviceChoices');
   const list = SERVICES.filter(s => s.cat === state.category);
   wrap.innerHTML = list.map(s => `
-    <button class="service-card overflow-hidden rounded-2xl border border-gray-100 bg-white text-left shadow-sm transition hover:shadow-md" data-service="${s.id}">
-      <div class="aspect-[4/3] overflow-hidden"><img src="${s.img}" alt="${s.name}" class="h-full w-full object-cover"></div>
+    <button class="service-card group overflow-hidden rounded-2xl border border-gray-100 bg-white text-left shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl" data-service="${s.id}">
+      <div class="aspect-[4/3] overflow-hidden"><img src="${s.img}" alt="${s.name}" class="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-110"></div>
       <div class="p-4">
         <h3 class="font-serif font-bold">${s.name}</h3>
         <p class="mt-1 text-sm text-gray-500">${s.duration} · ${money(s.price)}</p>
