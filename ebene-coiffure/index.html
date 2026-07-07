@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ébène Coiffure — Salon de coiffure africaine à Abidjan</title>
+<meta name="description" content="Salon de coiffure africaine à Abidjan : tresses, nattes, braids, knotless, tissages. Réservez en ligne et découvrez notre boutique de produits capillaires.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = { theme: { extend: {
+    colors: { ink: '#141414' },
+    fontFamily: {
+      serif: ['"Playfair Display"', 'serif'],
+      sans: ['Inter', 'sans-serif'],
+    },
+  } } }
+</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-white font-sans text-ink antialiased">
+
+<!-- HEADER -->
+<header class="sticky top-0 z-50 border-b border-gray-100 bg-white/90 backdrop-blur">
+  <div class="mx-auto flex h-20 max-w-6xl items-center justify-between px-6">
+    <a href="index.html" class="flex items-center gap-2"><img src="images/logo-ebene-coiffure.png" alt="Ébène Coiffure" class="h-24 w-24 object-contain"></a>
+    <nav class="hidden md:block">
+      <ul class="flex gap-8 text-sm font-medium">
+        <li><a href="index.html" class="text-ink">Accueil</a></li>
+        <li><a href="prestations.html" class="text-gray-500 hover:text-ink">Prestations</a></li>
+        <li><a href="galerie.html" class="text-gray-500 hover:text-ink">Galerie</a></li>
+        <li><a href="boutique.html" class="text-gray-500 hover:text-ink">Boutique</a></li>
+        <li><a href="contact.html" class="text-gray-500 hover:text-ink">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="boutique.html" class="relative hidden h-11 w-11 items-center justify-center rounded-full border border-gray-200 sm:flex" aria-label="Panier">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 4h2l2.4 12.2a2 2 0 0 0 2 1.6h7.2a2 2 0 0 0 2-1.6L20 8H6"/><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg>
+        <span class="cart-count absolute -right-1.5 -top-1.5 hidden h-[19px] min-w-[19px] items-center justify-center rounded-full bg-ink px-1 text-[11px] text-white">0</span>
+      </a>
+      <a href="rendez-vous.html" class="inline-flex items-center justify-center rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-black">Prendre RDV</a>
+      <button class="burger flex h-11 w-11 items-center justify-center rounded-full border border-gray-200 md:hidden" aria-label="Menu" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobileNav" class="hidden border-t border-gray-100 bg-white px-6 py-3 md:hidden">
+    <a href="index.html" class="block py-2.5 text-sm font-medium">Accueil</a>
+    <a href="prestations.html" class="block py-2.5 text-sm font-medium text-gray-500">Prestations</a>
+    <a href="galerie.html" class="block py-2.5 text-sm font-medium text-gray-500">Galerie</a>
+    <a href="boutique.html" class="block py-2.5 text-sm font-medium text-gray-500">Boutique</a>
+    <a href="contact.html" class="block py-2.5 text-sm font-medium text-gray-500">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO CARROUSEL -->
+<section class="relative h-[420px] overflow-hidden text-white sm:h-[480px]" id="heroCarousel">
+  <div class="hero-slide absolute inset-0 bg-ink bg-contain bg-center bg-no-repeat opacity-100 transition-opacity duration-[1500ms]" style="background-image:url('images/a\ \(1\).jpg')"></div>
+  <div class="hero-slide absolute inset-0 bg-ink bg-contain bg-center bg-no-repeat opacity-0 transition-opacity duration-[1500ms]" style="background-image:url('images/ss1.jpg')"></div>
+  <div class="hero-slide absolute inset-0 bg-ink bg-contain bg-center bg-no-repeat opacity-0 transition-opacity duration-[1500ms]" style="background-image:url('images/SS2.jpg')"></div>
+  <div class="hero-slide absolute inset-0 bg-ink bg-contain bg-center bg-no-repeat opacity-0 transition-opacity duration-[1500ms]" style="background-image:url('images/SS3.jpg')"></div>
+  <div class="hero-slide absolute inset-0 bg-ink bg-contain bg-center bg-no-repeat opacity-0 transition-opacity duration-[1500ms]" style="background-image:url('images/WhatsApp\ Image\ 2026-07-07\ at\ 11.57.52.jpeg')"></div>
+
+  <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/50 to-black/70"></div>
+
+  <div class="relative z-10 flex h-full items-center justify-center px-6">
+    <div class="mx-auto max-w-3xl text-center">
+      <span class="text-xs font-semibold uppercase tracking-[0.2em] text-white/70">Salon &amp; boutique afro — Abidjan</span>
+      <h1 class="mt-4 font-serif text-4xl font-bold leading-tight sm:text-5xl md:text-6xl">Ta coiffeuse préférée</h1>
+      <p class="mx-auto mt-5 max-w-xl text-white/85">Tresses, nattes, box braids, knotless, tissages — sublimez votre beauté naturelle dans notre salon à Abidjan.</p>
+      <div class="mt-9 flex flex-wrap justify-center gap-4">
+        <a href="rendez-vous.html" class="inline-flex items-center justify-center rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-ink transition hover:bg-white/90">Prendre rendez-vous</a>
+        <a href="boutique.html" class="inline-flex items-center justify-center rounded-full border border-white/40 px-7 py-3.5 text-sm font-semibold text-white transition hover:border-white">Voir la boutique</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Puces de navigation du carrousel -->
+  <div class="absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 gap-2.5" id="heroDots"></div>
+</section>
+
+<!-- INTRO -->
+<section class="bg-gradient-to-b from-gray-50 to-white py-20">
+  <div class="mx-auto max-w-3xl px-6 text-center">
+    <h2 class="font-serif text-2xl font-bold sm:text-3xl">Votre salon de coiffure africaine à Abidjan</h2>
+    <p class="mt-5 text-gray-500">
+      Ébène Coiffure est votre salon spécialisé en coiffures africaines à <strong class="text-ink">Cocody, Abidjan</strong>.
+      Notre équipe réalise vos <strong class="text-ink">tresses, nattes, box braids, knotless braids</strong> et bien d'autres
+      styles avec passion et savoir-faire.
+    </p>
+    <p class="mt-4 text-gray-500">Réservez votre rendez-vous en ligne et sublimez votre beauté naturelle.</p>
+  </div>
+</section>
+
+
+<section class="py-20">
+  <div class="mx-auto max-w-6xl px-6">
+    <div class="text-center">
+      <h2 class="font-serif text-2xl font-bold sm:text-3xl">Nos prestations de coiffure africaine</h2>
+      <p class="mx-auto mt-3 max-w-xl text-gray-500">Tresses, nattes, braids, knotless — découvrez l'art de la coiffure africaine à Abidjan.</p>
+    </div>
+    <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4" id="catPreviewGrid"></div>
+    <div class="mt-10 text-center">
+      <a href="prestations.html" class="inline-flex items-center justify-center rounded-full border border-ink px-7 py-3.5 text-sm font-semibold text-ink transition hover:bg-ink hover:text-white">Voir toutes les prestations</a>
+    </div>
+  </div>
+</section>
+
+
+<section class="bg-gray-50 py-20">
+  <div class="mx-auto max-w-6xl px-6">
+    <div class="text-center">
+      <h2 class="font-serif text-2xl font-bold sm:text-3xl">Galerie</h2>
+      <p class="mx-auto mt-3 max-w-xl text-gray-500">Découvrez nos réalisations et laissez-vous inspirer.</p>
+    </div>
+    <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3" id="galleryPreviewGrid"></div>
+    <div class="mt-10 text-center">
+      <a href="galerie.html" class="inline-flex items-center justify-center rounded-full border border-ink px-7 py-3.5 text-sm font-semibold text-ink transition hover:bg-ink hover:text-white">Voir toute la galerie</a>
+    </div>
+  </div>
+</section>
+
+<section class="bg-ink py-20 text-center text-white">
+  <div class="mx-auto max-w-lg px-6">
+    <h2 class="font-serif text-2xl font-bold sm:text-3xl">Restez informée</h2>
+    <p class="mt-3 text-white/60">Recevez nos dernières créations, offres exclusives et conseils beauté.</p>
+    <form id="newsletterForm" class="mt-7 flex flex-col gap-3 sm:flex-row">
+      <input type="email" required placeholder="Votre adresse email" class="flex-1 rounded-full border border-white/20 bg-white/5 px-5 py-3 text-sm text-white placeholder-white/40 outline-none focus:border-white/50">
+      <button type="submit" class="rounded-full bg-white px-6 py-3 text-sm font-semibold text-ink hover:bg-white/90">S'abonner</button>
+    </form>
+    <p class="mt-3 text-xs text-white/40">Nous respectons votre vie privée. Désinscription possible à tout moment.</p>
+  </div>
+</section>
+
+
+<footer class="bg-ink pt-14 text-white">
+  <div class="mx-auto max-w-6xl px-6">
+    <div class="grid gap-10 pb-12 sm:grid-cols-2 lg:grid-cols-4">
+      <div>
+         <a href="index.html" class="flex items-center gap-3">
+            <img src="images/logo-ebene-coiffure.png"alt="Ébène Coiffure"class="h-16 w-16 object-contain">
+         </a>
+         <p class="mt-3 max-w-xs text-sm text-white/50">Salon de coiffure africaine à Abidjan, spécialisé en tresses, nattes, braids et knotless braids. Réservez en ligne votre rendez-vous coiffure.</p>
+      </div>
+      <div>
+        <h4 class="mb-4 text-sm font-semibold">Navigation</h4>
+        <ul class="space-y-2.5 text-sm text-white/50">
+          <li><a href="index.html" class="hover:text-white">Accueil</a></li>
+          <li><a href="prestations.html" class="hover:text-white">Prestations</a></li>
+          <li><a href="galerie.html" class="hover:text-white">Galerie</a></li>
+          <li><a href="boutique.html" class="hover:text-white">Boutique</a></li>
+          <li><a href="rendez-vous.html" class="hover:text-white">Prendre RDV</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="mb-4 text-sm font-semibold">Contact</h4>
+        <ul class="space-y-2.5 text-sm text-white/50">
+          <li>Cocody, Abidjan</li>
+          <li>+225 07 00 00 00 00</li>
+          <li>contact@ebene-coiffure.ci</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="mb-4 text-sm font-semibold">Suivez-nous</h4>
+        <div class="flex gap-3">
+          <a href="#" class="flex h-10 w-10 items-center justify-center rounded-lg bg-white/10 hover:bg-white/20" aria-label="Instagram">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          </a>
+          <a href="#" class="flex h-10 w-10 items-center justify-center rounded-lg bg-white/10 hover:bg-white/20" aria-label="TikTok">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 4v10.5a3.5 3.5 0 1 1-3-3.46"/><path d="M14 4c.5 2.5 2 4 4.5 4.3"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="flex flex-wrap items-center justify-between gap-3 border-t border-white/10 py-6 text-sm text-white/40">
+      <span>© <span class="year-now"></span> Ébène Coiffure — Tous droits réservés</span>
+      <span class="flex gap-5"><a href="#" class="hover:text-white">Mentions légales</a><a href="#" class="hover:text-white">Politique du salon</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const catGrid = document.getElementById('catPreviewGrid');
+    const preview = SERVICE_CATEGORIES.slice(0, 4);
+    catGrid.innerHTML = preview.map(c => {
+      const svc = SERVICES.find(s => s.cat === c.id);
+      const count = SERVICES.filter(s => s.cat === c.id).length;
+      return `
+        <a href="prestations.html?cat=${c.id}" class="group overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:shadow-md">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="${svc.img}" alt="${c.label}" class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
+          </div>
+          <div class="flex items-center justify-between p-5">
+            <div>
+              <h3 class="font-serif font-bold">${c.label}</h3>
+              <span class="text-sm text-gray-500">${count} prestation${count > 1 ? 's' : ''}</span>
+            </div>
+            <span class="text-gray-400 transition group-hover:translate-x-1 group-hover:text-ink">→</span>
+          </div>
+        </a>`;
+    }).join('');
+
+    
+    const galGrid = document.getElementById('galleryPreviewGrid');
+    galGrid.innerHTML = GALLERY_IMAGES.slice(0, 6).map(src => `
+      <div class="aspect-square overflow-hidden rounded-2xl">
+        <img src="${src}" alt="Réalisation Ébène Coiffure" class="h-full w-full object-cover transition duration-500 hover:scale-105">
+      </div>`).join('');
+
+    document.getElementById('newsletterForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      showToast('Merci pour votre inscription !');
+      e.target.reset();
+    });
+
+    const slides = document.querySelectorAll('#heroCarousel .hero-slide');
+    const dotsWrap = document.getElementById('heroDots');
+    let heroIndex = 0;
+
+    dotsWrap.innerHTML = Array.from(slides).map((_, i) =>
+      `<button class="hero-dot h-2 w-2 rounded-full transition ${i === 0 ? 'bg-white' : 'bg-white/40'}" data-i="${i}" aria-label="Photo ${i + 1}"></button>`
+    ).join('');
+    const dots = dotsWrap.querySelectorAll('.hero-dot');
+
+    function showHeroSlide(i) {
+      slides.forEach((s, idx) => s.classList.toggle('opacity-100', idx === i));
+      slides.forEach((s, idx) => s.classList.toggle('opacity-0', idx !== i));
+      dots.forEach((d, idx) => {
+        d.classList.toggle('bg-white', idx === i);
+        d.classList.toggle('bg-white/40', idx !== i);
+      });
+      heroIndex = i;
+    }
+
+    let heroTimer = setInterval(() => showHeroSlide((heroIndex + 1) % slides.length), 4500);
+
+    dots.forEach(dot => dot.addEventListener('click', () => {
+      clearInterval(heroTimer);
+      showHeroSlide(Number(dot.dataset.i));
+      heroTimer = setInterval(() => showHeroSlide((heroIndex + 1) % slides.length), 4500);
+    }));
+  });
+</script>
+</body>
+</html>
